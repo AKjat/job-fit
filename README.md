@@ -1,6 +1,6 @@
 # Job-fit helper
 
-**Live demo:** https://job-fit-gilt.vercel.app
+**Live demo:** https://akshit-job-fit.vercel.app
 
 Paste a job description and your resume to see which skills you already show, which are missing,
 and which of your bullets fit the role best. An optional **AI meaning match** runs a small
